@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+secrets.py
+
+# TLS private keys
+*.key
+*.pem
+*.der
+
+# Generated telemetry
+*.csv
+*.log
