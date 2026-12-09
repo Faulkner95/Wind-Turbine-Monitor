@@ -20,3 +20,16 @@ SD_MOUNT = "/sd"
 
 # Energy tracking 
 ENERGY_PERIOD = 86400
+
+# INA219 configuration
+I2C_SDA = 21
+I2C_SCL = 22
+I2C_FREQ = 100000
+INA219_ADDRESS = 0x40
+
+# RPM sensor configuration
+RPM_PIN = 27
+RPM_PULLUP = True
+
+# Status LED
+LED_PIN = 14
