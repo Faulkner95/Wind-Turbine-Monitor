@@ -33,3 +33,22 @@ RPM_PULLUP = True
 
 # Status LED
 LED_PIN = 14
+
+# MicroSD configuration 
+# If using board w/GPIO 5 designated bootstrapping pin verify SD card does not interfere with boot process. 
+# If so, consider using a different GPIO pin for SD card CS as per your board specs or verify SD card is not present during boot.
+
+SD_ENABLED = False
+SD_SPI_ID = 2
+SD_SCK = 18
+SD_MISO = 19
+SD_MOSI = 23
+SD_CS = 5
+
+# Storage intervals
+ARCHIVE_INTERVAL = 86400
+TELEMETRY_FILE = "telemetry.csv"
+
+# Network storage configuration
+REMOTE_LOGGING_ENABLED = True
+TELEMETRY_ENDPOINT = "/api/telemetry"
